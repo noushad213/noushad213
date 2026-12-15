@@ -1,4 +1,4 @@
-# Hi, I'm Noushad Hamid 👋
+# Hi, I'm Noushad Hamid 
 
 ### Cybersecurity · App Development · UI Design
 
